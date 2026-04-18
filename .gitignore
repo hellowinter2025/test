@@ -1,0 +1,1 @@
+Nothing should be ignored in this case, as the added files are all source/config files (.md, .json, .html, .py) and not build artifacts, dependencies, or temporary files.

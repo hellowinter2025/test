@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>测试页面</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+        .card {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 10px 0;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <h1>前端能力测试页面</h1>
+    
+    <div class="card">
+        <h2>待办事项列表</h2>
+        <input type="text" id="todoInput" placeholder="输入待办事项...">
+        <button onclick="addTodo()">添加</button>
+        <ul id="todoList"></ul>
+    </div>
+    
+    <div class="card">
+        <h2>计数器</h2>
+        <p>当前计数：<span id="count">0</span></p>
+        <button onclick="increment()">增加</button>
+        <button onclick="decrement()">减少</button>
+        <button onclick="reset()">重置</button>
+    </div>
+
+    <script>
+        // 待办事项功能
+        function addTodo() {
+            const input = document.getElementById('todoInput');
+            const list = document.getElementById('todoList');
+            if (input.value.trim()) {
+                const li = document.createElement('li');
+                li.textContent = input.value;
+                list.appendChild(li);
+                input.value = '';
+            }
+        }
+
+        // 计数器功能
+        let count = 0;
+        function updateCount() {
+            document.getElementById('count').textContent = count;
+        }
+        function increment() {
+            count++;
+            updateCount();
+        }
+        function decrement() {
+            count--;
+            updateCount();
+        }
+        function reset() {
+            count = 0;
+            updateCount();
+        }
+    </script>
+</body>
+</html>
