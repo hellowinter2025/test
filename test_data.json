@@ -1,0 +1,36 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "张三",
+      "email": "zhangsan@example.com",
+      "age": 28,
+      "department": "技术部",
+      "skills": ["Python", "Java", "JavaScript"],
+      "active": true
+    },
+    {
+      "id": 2,
+      "name": "李四",
+      "email": "lisi@example.com",
+      "age": 32,
+      "department": "产品部",
+      "skills": ["产品设计", "数据分析", "项目管理"],
+      "active": true
+    },
+    {
+      "id": 3,
+      "name": "王五",
+      "email": "wangwu@example.com",
+      "age": 25,
+      "department": "设计部",
+      "skills": ["UI设计", "UX设计", "Figma"],
+      "active": false
+    }
+  ],
+  "metadata": {
+    "total_count": 3,
+    "active_count": 2,
+    "generated_at": "2024-01-15T10:30:00Z"
+  }
+}
